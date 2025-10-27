@@ -52,7 +52,7 @@ DesafioControleFluxo/
 
 ### Passo 1: Clone o Repositório
 
-git clone https://github.com/SeuUsuario/DesafioControleFluxo.git
+git clone https://github.com/AlineMirian/DesafioControleFluxo.git
 cd DesafioControleFluxo
 
 
